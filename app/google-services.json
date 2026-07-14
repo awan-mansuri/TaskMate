@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "993813705442",
+    "project_id": "tmmm-71610",
+    "storage_bucket": "tmmm-71610.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:993813705442:android:4bd1ff0dd3f2a275b2a4bb",
+        "android_client_info": {
+          "package_name": "com.ljku.taskmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdrBi2C_EHJbqxmfOw7A2qAima8gRxrgs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
